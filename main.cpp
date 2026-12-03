@@ -1,16 +1,6 @@
 #include <string>
 #include <vector>
 
-void greatest_divisor() {
-    int a = 48, b = 18;
-    while (b != 0) {
-        int t = a % b;
-        a = b;
-        b = t;
-    }
-    (void)a;
-}
-
 void gcd_triple() {
     int a = 24, b = 36, c = 60;
     int g = a;
@@ -18,18 +8,6 @@ void gcd_triple() {
         if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
     }
     (void)g;
-}
-
-void least_multiple() {
-    int a = 6, b = 8;
-    int x = a, y = b;
-    while (y != 0) {
-        int t = x % y;
-        x = y;
-        y = t;
-    }
-    int lcm = a / x * b;
-    (void)lcm;
 }
 
 void fibonacci_sum() {
@@ -45,17 +23,17 @@ void fibonacci_sum() {
 }
 
 extern "C" int radiant_ember();
-extern void gentle_canyon();
-extern void quiet_compass();
-extern void gentle_compass();
+extern "C" void cedar_delta();
+extern "C" void calm_delta();
+extern "C" void prime_thicket();
+extern "C" void eager_thorn();
 
 int main() {
-    greatest_divisor();
     gcd_triple();
-    least_multiple();
     fibonacci_sum();
-    gentle_canyon();
-    quiet_compass();
-    gentle_compass();
+    cedar_delta();
+    calm_delta();
+    prime_thicket();
+    eager_thorn();
     return radiant_ember();
 }
